@@ -1,0 +1,33 @@
+{
+  "name": "@cinqueport/ctcc-mcp",
+  "version": "2.0.0",
+  "description": "Zero-dependency MCP stdio-to-Streamable-HTTP bridge for Cinqueport CTCC™ (LLM token & budget circuit breaker + prompt optimizer over x402).",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "cinqueport-ctcc-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "token-counter",
+    "llm-cost",
+    "circuit-breaker",
+    "base",
+    "cinqueport"
+  ],
+  "author": "Cinqueport (Pavilion (Stockport) Ltd)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jamesbjgates-web/cinqueport-ctcc-mcp.git"
+  },
+  "homepage": "https://cinqueport.net"
+}
